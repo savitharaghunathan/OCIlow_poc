@@ -1,0 +1,14 @@
+{
+  "org.cncf.ai.interop.profile.version": "1.0.0",
+  "org.cncf.ai.artifact.type": "model",
+  "org.cncf.ai.lifecycle.status": "experimental",
+  "org.cncf.ai.model.mof.class": "III",
+  "org.cncf.ai.model.mof.version": "1.0",
+  "org.cncf.ai.model.mof.components": "model-architecture,final-model-parameters,technical-report,evaluation-results,evaluation-data,model-card,data-card,model-openness-config-file",
+  "org.cncf.ai.security.signing.framework": "sigstore",
+  "org.cncf.ai.security.sbom.format": "spdx",
+  "org.cncf.ai.security.provenance.type": "in-toto",
+  "org.cncf.ai.packaging.format": "modelpack",
+  "org.opencontainers.image.title": "triage-router",
+  "org.opencontainers.image.version": "0.1.0"
+}
