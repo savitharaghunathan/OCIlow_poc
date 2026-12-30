@@ -24,21 +24,9 @@ Annotation shape passed. Evidence and MOF compliance remain unverified.
 
 The checker exits nonzero and prints errors for missing or malformed fields. It accepts either a direct annotation map, like the example, or an object with an `annotations` map. It does not inspect an OCI artifact or validate signatures, SBOMs, provenance, file contents, licenses, or model behavior.
 
-## Project files
-
-| Path | Contents |
-| --- | --- |
-| [PLAN.md](PLAN.md) | Proposed demo flow, timing budget, architecture, implementation tasks, and pass criteria |
-| [docs/research/PROFILE.md](docs/research/PROFILE.md) | Proposed manifest fields, evidence checks, and failure cases |
-| [docs/research/RECON.md](docs/research/RECON.md) | Research notes on the initiative, existing work, risks, and experiments |
-| [examples/annotations.json](examples/annotations.json) | Example input for the draft annotation checker; it does not include supporting evidence |
-| [scripts/check_annotations.py](scripts/check_annotations.py) | Offline annotation shape checker |
-| [scripts/test_annotations.py](scripts/test_annotations.py) | Unit tests for checker behavior |
-| [scripts/refresh-sources.sh](scripts/refresh-sources.sh) | Fetches current upstream initiative and issue snapshots |
-
 ## Next implementation step
 
-Follow the build order in [PLAN.md](PLAN.md): first inspect the referenced `model-cli` prototype and prove that a local registry, kind, Flux, and KServe can complete a real prediction on the target machine. Then test ModelPack packaging and evidence verification against the same immutable digest. Record actual versions and results before claiming compatibility or timing.
+Follow the build order in [PLAN.md](PLAN.md): first inspect the referenced `model-cli` prototype and prove that a local registry, kind, Flux, and KServe can complete a real prediction on the target machine. Then test ModelPack packaging and evidence verification against the same immutable digest. The [research notes](docs/research/RECON.md) record the existing work and integration risks. Record actual versions and results before claiming compatibility or timing.
 
 ## Refresh research sources
 
